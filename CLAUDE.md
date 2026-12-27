@@ -35,6 +35,7 @@ Read it before you write code. Build only what it describes.
 - Small components, each with `modifier: Modifier = Modifier` and a private `@ThemePreviews` preview.
 - Modifier order: size, `clickable`, then inner padding. Touch targets at least 48 dp.
 - No fixed height or width on text. `start`/`end`, never `left`/`right`.
+- Anything you can tap has text or a `contentDescription`, from a string resource.
 
 ## Test rules
 - JUnit 4, in `app/src/test/`. Test names say the behaviour: `takenCellIgnoresTheMove`.
@@ -50,6 +51,8 @@ Read it before you write code. Build only what it describes.
 
 ## Done means
 - it builds, the unit tests pass, and you ran it
+- no lint warning (`./gradlew lintDebug`) is dismissed without testing it
+- UI changes were checked at 200% font on a small screen, in portrait and landscape
 - you listed every file you changed and explained the code
 
 ## When unsure
