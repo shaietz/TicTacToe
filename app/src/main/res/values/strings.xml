@@ -6,4 +6,7 @@
     <string name="status_won">%1$s wins</string>
     <string name="status_draw">Draw</string>
     <string name="play_again">Play again</string>
+    <!-- Read aloud by a screen reader: row, column, then X or O -->
+    <string name="cell_empty">Row %1$d, column %2$d, empty</string>
+    <string name="cell_marked">Row %1$d, column %2$d, %3$s</string>
 </resources>

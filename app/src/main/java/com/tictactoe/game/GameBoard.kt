@@ -13,7 +13,11 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import com.tictactoe.R
 import com.tictactoe.ui.preview.ThemePreviews
 import com.tictactoe.ui.theme.TicTacToeTheme
 import com.tictactoe.ui.theme.spacing
@@ -41,6 +45,7 @@ fun GameBoard(
                     val index = row * 3 + column
                     Cell(
                         player = board[index],
+                        description = cellDescription(row, column, board[index]),
                         enabled = enabled,
                         onClick = { onCellClick(index) },
                         modifier = Modifier
@@ -53,17 +58,27 @@ fun GameBoard(
     }
 }
 
+/** What a screen reader says for a cell. People count rows and columns from 1, the code from 0. */
+@Composable
+private fun cellDescription(row: Int, column: Int, player: Player?): String =
+    if (player == null) {
+        stringResource(R.string.cell_empty, row + 1, column + 1)
+    } else {
+        stringResource(R.string.cell_marked, row + 1, column + 1, player.name)
+    }
+
 /** One cell: X, O or empty. Only an empty cell can be tapped, and only while the game is on. */
 @Composable
 private fun Cell(
     player: Player?,
+    description: String,
     enabled: Boolean,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     Surface(
         onClick = onClick,
-        modifier = modifier,
+        modifier = modifier.semantics { contentDescription = description },
         enabled = enabled && player == null,
         shape = MaterialTheme.shapes.medium,
         color = MaterialTheme.colorScheme.surfaceVariant,

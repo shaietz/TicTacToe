@@ -12,6 +12,7 @@ Users: two people sharing the phone.
 6. "Play again" appears at the end. It clears the board, and X starts.
 7. Rotating the phone mid-game keeps the board and the turn.
 8. English and Hebrew, light and dark, readable at 200% font size.
+9. With a screen reader, every cell says its row, its column and what is in it.
 
 ## Out of scope
 Computer opponent, online play, scores, undo, move history.
