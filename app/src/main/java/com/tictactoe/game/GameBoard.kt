@@ -72,7 +72,7 @@ private fun Cell(
             if (player != null) {
                 Text(
                     text = player.name,
-                    style = MaterialTheme.typography.displaySmall,
+                    style = MaterialTheme.typography.displayMedium,
                     color = when (player) {
                         Player.X -> MaterialTheme.colorScheme.primary
                         Player.O -> MaterialTheme.colorScheme.tertiary
