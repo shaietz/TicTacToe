@@ -31,7 +31,7 @@ Read it before you write code. Build only what it describes.
 
 ## UI rules
 - Colours, type and shapes from `MaterialTheme`, gaps from `MaterialTheme.spacing`. No dynamic colour.
-- Every string in `values/strings.xml`, with Hebrew in `values-he/strings.xml`.
+- Every string in `values/strings.xml`, with Hebrew in `values-iw/strings.xml`. Not `values-he`: Android shows English.
 - Small components, each with `modifier: Modifier = Modifier` and a private `@ThemePreviews` preview.
 - Modifier order: size, `clickable`, then inner padding. Touch targets at least 48 dp.
 - No fixed height or width on text. `start`/`end`, never `left`/`right`.
