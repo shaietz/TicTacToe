@@ -1,3 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TicTacToe</string>
+    <string name="app_name">Tic Tac Toe</string>
+    <!-- %1$s is the player: X or O -->
+    <string name="status_turn">%1$s\'s turn</string>
+    <string name="status_won">%1$s wins</string>
+    <string name="status_draw">Draw</string>
+    <string name="play_again">Play again</string>
 </resources>

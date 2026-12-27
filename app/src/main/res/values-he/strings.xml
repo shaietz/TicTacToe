@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">איקס עיגול</string>
+    <!-- %1$s is the player: X or O -->
+    <string name="status_turn">התור של %1$s</string>
+    <string name="status_won">ניצחון ל-%1$s</string>
+    <string name="status_draw">תיקו</string>
+    <string name="play_again">לשחק שוב</string>
+</resources>
